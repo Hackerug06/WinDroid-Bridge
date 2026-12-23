@@ -3,6 +3,8 @@ productName: WinDroid
 copyright: Copyright © 2026 WinDroid
 extraMetadata:
   main: electron/main.cjs
+  description: Windows desktop emulator with an integrated Android subsystem.
+  author: WinDroid
 directories:
   output: release
 files:
@@ -17,10 +19,12 @@ win:
     - target: portable
       arch:
         - x64
-  artifactName: ${productName}-${version}-${arch}-${target}.${ext}
 nsis:
   oneClick: false
   allowToChangeInstallationDirectory: true
   createDesktopShortcut: true
   createStartMenuShortcut: true
   shortcutName: WinDroid
+  artifactName: ${productName}-Setup-${version}-${arch}.${ext}
+portable:
+  artifactName: ${productName}-Portable-${version}-${arch}.${ext}
