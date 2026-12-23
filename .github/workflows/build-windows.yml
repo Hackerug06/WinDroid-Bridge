@@ -25,16 +25,16 @@ jobs:
         shell: bash
         run: |
           if [ -f package-lock.json ]; then
-            npm ci
+            npm ci --legacy-peer-deps
           else
-            npm install
+            npm install --legacy-peer-deps
           fi
 
       - name: Build web app
         run: npm run build
 
       - name: Install Electron packager
-        run: npm install --no-save electron@35 electron-builder@26
+        run: npm install --no-save --legacy-peer-deps electron@35 electron-builder@26
 
       - name: Build Windows installer (.exe)
         run: npx electron-builder --win --x64 --publish never
