@@ -1,0 +1,6 @@
+{
+  "name": "WinDroid",
+  "description": "An interactive Windows desktop emulator with an integrated Android subsystem for running, installing, and inspecting Android apps inside native-style windows.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
